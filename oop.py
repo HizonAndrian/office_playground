@@ -1,0 +1,13 @@
+class Engine:
+    def __init__(self, engine):
+        self.engine = engine
+
+class Car:
+    def __init__(self, brand, model, engine):
+        self.brand = brand
+        self.model = model
+        self.car_engine = Engine(engine)
+
+car1 = Car("Honda", "Civic", "Broom")
+
+print(car1.car_engine.engine)
