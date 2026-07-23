@@ -19,9 +19,3 @@ print("nice.")
 
 #This is a new feature
 print("This is an update")
-
-# Main Commit
-
-# Feature Branch
-
-# Pull request for merging
